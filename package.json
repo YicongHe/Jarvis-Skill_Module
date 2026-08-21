@@ -1,0 +1,8 @@
+{
+  "name": "jarvis-skill-system-py",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "example": "python example_run.py"
+  }
+}
